@@ -1,5 +1,5 @@
 streamlit
-pymupdf
+PyMuPDF
 python-docx
 pandas
 scikit-learn
