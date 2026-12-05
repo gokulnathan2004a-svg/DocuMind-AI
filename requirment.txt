@@ -1,0 +1,9 @@
+streamlit
+pymupdf
+python-docx
+pandas
+scikit-learn
+pytesseract
+Pillow
+reportlab
+openpyxl
